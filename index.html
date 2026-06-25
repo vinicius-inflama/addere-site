@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Addere Higiene — Eficiência para o seu negócio</title>
+<meta name="description" content="Soluções completas em higiene profissional para ambientes mais organizados, seguros e eficientes.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preload" href="fonts/Erode-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Satoshi-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="topo">
+
+<!-- ============================================================
+     SVG DEFS reutilizáveis (isotipo da marca)
+     ============================================================ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs><path id="rib" d="M0 5 C16 -2 28 10 52 3 L52 16 C28 23 16 11 0 18 Z"/>
+    <g id="logo-iso"><use href="#rib" x="3" y="2"/><use href="#rib" x="63" y="2"/><use href="#rib" x="11" y="32"/><use href="#rib" x="71" y="32"/><use href="#rib" x="3" y="62"/><use href="#rib" x="63" y="62"/></g>
+  </defs>
+</svg>
+
+<!-- ============================================================
+     HEADER / NAV  (reaproveitável entre páginas)
+     ============================================================ -->
+<header class="site-header" id="siteHeader">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="Addere Higiene — página inicial">
+      <svg class="brand__mark" viewBox="0 0 130 86" aria-hidden="true"><use href="#logo-iso"/></svg>
+      <span class="brand__word">addere <span>higiene</span></span>
+    </a>
+    <nav class="nav__menu" id="navMenu" aria-label="Navegação principal">
+      <a class="nav__link is-active" href="#topo">Home</a>
+      <a class="nav__link" href="#a-addere">A Addere</a>
+      <a class="nav__link" href="#ambientes">Produtos</a>
+      <a class="nav__link" href="#contato">Contato</a>
+      <span class="nav__link nav__soon" aria-disabled="true">Blog<span class="tag-soon">em breve</span></span>
+      <span class="nav__cta">
+        <a class="btn btn--primary" href="#catalogo">Baixe o catálogo
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>
+        </a>
+      </span>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navMenu"><span></span></button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ====================== HERO — tile claro (seção 1) ====================== -->
+  <section class="hero tile tile--light wrap" aria-labelledby="hero-title">
+    <div class="hero__grid">
+      <div class="hero__copy reveal">
+        <span class="eyebrow">Eficiência para o seu negócio</span>
+        <h1 class="hero__title" id="hero-title">Sua empresa merece uma gestão de higiene mais <span class="accent">inteligente</span></h1>
+        <p class="lead">Soluções completas em higiene profissional para ambientes mais organizados, seguros e eficientes.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary btn--lg" href="#catalogo">Baixe o catálogo
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>
+          </a>
+          <a class="arrow-link" href="#a-addere">Conheça a Addere
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m0 0-6-6m6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero__media reveal">
+        <div class="ph ph--shadow hero__img ar-45" role="img" aria-label="Espaço reservado: ambiente com produtos Addere aplicados ou packshot dos produtos em display">
+          <div class="ph__label">
+            <svg class="ph__ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.8"/><path d="m21 15-5-5L5 21"/></svg>
+            <small>Imagem · 4:5</small><b>Ambiente com produtos aplicados<br>ou packshot em display</b>
+          </div>
+        </div>
+        <div class="badge-elite">
+          <span class="seal" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 8.5 8 11 4.6-2.5 8-6 8-11V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <span><small>Selo parceiro</small><b>Exclusivo Elite Higiene</b></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== SOLUÇÃO COMPLETA — tile escuro, índice (seção 2) ============== -->
+  <section class="solucao tile tile--dark" aria-labelledby="sol-title">
+    <div class="wrap solucao__grid">
+      <div class="solucao__intro reveal">
+        <h2 id="sol-title">A solução completa para a higiene da sua empresa</h2>
+      </div>
+      <ol class="index reveal">
+        <li class="index__row"><span class="index__num">01</span><span class="index__title">Comodato</span><span class="index__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></li>
+        <li class="index__row"><span class="index__num">02</span><span class="index__title">Equipe especializada</span><span class="index__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></li>
+        <li class="index__row"><span class="index__num">03</span><span class="index__title">Consultoria técnica</span><span class="index__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ====================== A ADDERE — tile claro (seção 3) ====================== -->
+  <section class="sobre tile tile--light" id="a-addere" aria-labelledby="sobre-title">
+    <div class="wrap sobre__grid">
+      <div class="sobre__media reveal">
+        <div class="ph ph--shadow sobre__img ar-34" role="img" aria-label="Espaço reservado: imagem ambientada de alto padrão demonstrando a solução Addere em uso">
+          <div class="ph__label">
+            <svg class="ph__ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.8"/><path d="m21 15-5-5L5 21"/></svg>
+            <small>Imagem · 3:4</small><b>Ambiente de alto padrão<br>com a solução em uso</b>
+          </div>
+        </div>
+      </div>
+      <div class="sobre__copy reveal">
+        <h2 id="sobre-title" style="margin-bottom:1.6rem">A Addere</h2>
+        <p>A Addere nasceu com um propósito simples: tornar a higiene profissional mais eficiente, organizada e livre de preocupações para as empresas.</p>
+        <p>Mais do que fornecer produtos, atuamos como parceiros da operação, oferecendo soluções completas que unem comodato, atendimento técnico consultivo, manutenção preventiva e produtos premium Elite Professional.</p>
+        <p>Ao longo dos anos, construímos nossa trajetória acreditando que a higiene não deve ser uma preocupação constante para gestores e equipes. Por isso, acompanhamos de perto a rotina de cada cliente, entendendo suas necessidades e propondo soluções que reduzem desperdícios, melhoram a experiência dos usuários e garantem mais previsibilidade para a operação.</p>
+        <p>Hoje, a Addere é reconhecida por transformar um serviço essencial em uma gestão mais simples, eficiente e confiável.</p>
+        <p>Porque cuidar bem dos ambientes também é cuidar das pessoas. E cuidar bem também é eficiência.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== QUEM CONFIA — tile escuro, marquee fantasma (seção 4) ============== -->
+  <section class="ghost tile tile--dark" aria-labelledby="confia-title">
+    <div class="wrap ghost__head reveal"><span class="label" id="confia-title">Quem confia</span></div>
+    <div class="marquee" aria-label="Clientes que confiam na Addere">
+      <div class="marquee__track" id="marqueeTrack">
+        <!-- Monogramas placeholder (substituir pelos logos reais dos clientes) -->
+        <span class="client"><svg viewBox="0 0 150 40" fill="currentColor" aria-hidden="true"><circle cx="20" cy="20" r="15" fill="none" stroke="currentColor" stroke-width="4"/><rect x="48" y="13" width="74" height="8" rx="4"/><rect x="48" y="26" width="48" height="6" rx="3" opacity=".55"/></svg></span>
+        <span class="client"><svg viewBox="0 0 150 40" fill="currentColor" aria-hidden="true"><rect x="7" y="7" width="26" height="26" rx="5" transform="rotate(45 20 20)"/><rect x="48" y="13" width="64" height="8" rx="4"/><rect x="48" y="26" width="56" height="6" rx="3" opacity=".55"/></svg></span>
+        <span class="client"><svg viewBox="0 0 150 40" fill="currentColor" aria-hidden="true"><circle cx="15" cy="20" r="11"/><circle cx="28" cy="20" r="11" opacity=".5"/><rect x="50" y="13" width="80" height="8" rx="4"/><rect x="50" y="26" width="40" height="6" rx="3" opacity=".55"/></svg></span>
+        <span class="client"><svg viewBox="0 0 150 40" fill="currentColor" aria-hidden="true"><path d="M20 4 36 34 4 34 Z"/><rect x="48" y="13" width="58" height="8" rx="4"/><rect x="48" y="26" width="70" height="6" rx="3" opacity=".55"/></svg></span>
+        <span class="client"><svg viewBox="0 0 150 40" fill="currentColor" aria-hidden="true"><path d="M20 3 35 12 35 28 20 37 5 28 5 12 Z"/><rect x="50" y="13" width="70" height="8" rx="4"/><rect x="50" y="26" width="44" height="6" rx="3" opacity=".55"/></svg></span>
+        <span class="client"><svg viewBox="0 0 150 40" fill="currentColor" aria-hidden="true"><circle cx="20" cy="20" r="15" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="20" cy="20" r="5"/><rect x="50" y="13" width="62" height="8" rx="4"/><rect x="50" y="26" width="52" height="6" rx="3" opacity=".55"/></svg></span>
+        <span class="client"><svg viewBox="0 0 150 40" fill="currentColor" aria-hidden="true"><path d="M5 28 C12 22 18 30 28 23 L28 31 C18 38 12 30 5 35 Z"/><path d="M5 14 C12 8 18 16 28 9 L28 17 C18 24 12 16 5 21 Z"/><rect x="48" y="13" width="66" height="8" rx="4"/><rect x="48" y="26" width="50" height="6" rx="3" opacity=".55"/></svg></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== ESCOLHA O AMBIENTE + produtos — tile claro (seção 5) ============== -->
+  <section class="ambientes tile tile--light" id="ambientes" aria-labelledby="amb-title">
+    <div class="wrap">
+      <div class="ambientes__grid">
+        <div class="ambientes__media reveal">
+          <div class="ph ph--shadow ar-43" role="img" aria-label="Espaço reservado: produto ambientado conforme o ambiente selecionado">
+            <span class="ph__chip" id="ambChip">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-5.7-7-11a7 7 0 0 1 14 0c0 5.3-7 11-7 11Z"/></svg>
+              Banheiro
+            </span>
+            <div class="ph__label">
+              <svg class="ph__ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.8"/><path d="m21 15-5-5L5 21"/></svg>
+              <small>Imagem do produto ambientado · 4:3</small><b>Ambiente selecionado</b>
+            </div>
+          </div>
+        </div>
+        <div class="ambientes__copy reveal">
+          <h2 id="amb-title">Escolha o ambiente que você quer transformar com a Addere</h2>
+          <div class="amb-tabs" role="tablist" aria-label="Selecionar ambiente">
+            <button class="amb-tab is-active" role="tab" aria-selected="true">Banheiro</button>
+            <button class="amb-tab" role="tab" aria-selected="false">Cozinha</button>
+            <button class="amb-tab" role="tab" aria-selected="false">Restaurante</button>
+            <button class="amb-tab" role="tab" aria-selected="false">Hospital</button>
+          </div>
+          <a class="arrow-link" href="#produtos">Veja todos os produtos
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m0 0-6-6m6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- carrossel de produtos (Nome + REF) -->
+      <div class="produtos reveal" id="produtos">
+        <div class="produtos__head">
+          <h3>Soluções para o seu ambiente</h3>
+          <div class="carousel__nav">
+            <button class="carousel__btn" data-dir="-1" aria-label="Produtos anteriores"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
+            <button class="carousel__btn" data-dir="1" aria-label="Próximos produtos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+          </div>
+        </div>
+        <div class="carousel__track" id="prodTrack">
+          <article class="product"><div class="ph product__img ar-11" role="img" aria-label="Foto do produto"><div class="ph__label"><small>Foto · 1:1</small></div></div><h3 class="product__name">Nome do produto</h3><p class="product__ref">Ref 9999</p></article>
+          <article class="product"><div class="ph product__img ar-11" role="img" aria-label="Foto do produto"><div class="ph__label"><small>Foto · 1:1</small></div></div><h3 class="product__name">Nome do produto</h3><p class="product__ref">Ref 9999</p></article>
+          <article class="product"><div class="ph product__img ar-11" role="img" aria-label="Foto do produto"><div class="ph__label"><small>Foto · 1:1</small></div></div><h3 class="product__name">Nome do produto</h3><p class="product__ref">Ref 9999</p></article>
+          <article class="product"><div class="ph product__img ar-11" role="img" aria-label="Foto do produto"><div class="ph__label"><small>Foto · 1:1</small></div></div><h3 class="product__name">Nome do produto</h3><p class="product__ref">Ref 9999</p></article>
+          <article class="product"><div class="ph product__img ar-11" role="img" aria-label="Foto do produto"><div class="ph__label"><small>Foto · 1:1</small></div></div><h3 class="product__name">Nome do produto</h3><p class="product__ref">Ref 9999</p></article>
+          <article class="product"><div class="ph product__img ar-11" role="img" aria-label="Foto do produto"><div class="ph__label"><small>Foto · 1:1</small></div></div><h3 class="product__name">Nome do produto</h3><p class="product__ref">Ref 9999</p></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== CATÁLOGO — tile profundo (seção 6) ====================== -->
+  <section class="catalogo tile tile--deep" id="catalogo" aria-labelledby="cat-title">
+    <div class="wrap catalogo__inner">
+      <div class="catalogo__copy reveal">
+        <h2 id="cat-title">Baixe o catálogo e veja todas nossas soluções pro seu ambiente</h2>
+        <p>Conheça a linha completa de produtos premium Elite Professional e as soluções Addere para cada operação.</p>
+        <a class="btn btn--onDark btn--lg" href="#" aria-label="Baixar o catálogo Addere (PDF)">Baixar catálogo (PDF)
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>
+        </a>
+      </div>
+      <div class="catalogo__media reveal">
+        <div class="catalog-cover" aria-hidden="true">
+          <svg class="cc-mark" viewBox="0 0 130 86"><use href="#logo-iso"/></svg>
+          <div class="cc-title">Catálogo<br>Addere</div>
+          <div class="cc-sub">Soluções 2026</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER (reaproveitável entre páginas) + CONTATO
+     ============================================================ -->
+<footer class="site-footer" id="contato">
+  <div class="wrap footer__top">
+    <div class="footer__brand">
+      <a class="brand" href="index.html" aria-label="Addere Higiene">
+        <svg class="brand__mark" viewBox="0 0 130 86" aria-hidden="true"><use href="#logo-iso"/></svg>
+        <span class="brand__word">addere <span>higiene</span></span>
+      </a>
+      <p class="footer__tag">Mais do que entregar produtos de higiene, entregamos <b>tranquilidade</b> para quem cuida de pessoas.</p>
+      <div class="footer__social">
+        <a href="#" aria-label="Instagram da Addere"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="#" aria-label="LinkedIn da Addere"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 10v7M7 7v.01M11 17v-4a2 2 0 0 1 4 0v4"/></svg></a>
+        <a href="https://wa.me/" aria-label="WhatsApp da Addere"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.5 7.3L3 21l2.3-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg></a>
+      </div>
+    </div>
+    <nav class="footer__col" aria-label="Navegação do rodapé">
+      <h4>Navegação</h4>
+      <a href="#topo">Home</a><a href="#a-addere">A Addere</a><a href="#ambientes">Produtos</a><a href="#contato">Contato</a>
+    </nav>
+    <nav class="footer__col" aria-label="Ambientes">
+      <h4>Ambientes</h4>
+      <a href="#ambientes">Banheiro</a><a href="#ambientes">Cozinha</a><a href="#ambientes">Restaurante</a><a href="#ambientes">Hospital</a>
+    </nav>
+    <div class="footer__col footer__contact">
+      <h4>Contato</h4>
+      <a href="https://wa.me/" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.5 7.3L3 21l2.3-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg><span>WhatsApp — atendimento direto</span></a>
+      <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>contato@adderehigiene.com.br</span></a>
+      <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-5.7-7-11a7 7 0 0 1 14 0c0 5.3-7 11-7 11Z"/></svg><span>Zona Leste, Suzano, Itaquaquecetuba, Ferraz, Mogi e região</span></a>
+    </div>
+  </div>
+  <div class="wrap footer__bottom">
+    <span>© 2026 Addere Higiene. Eficiência para o seu negócio.</span>
+    <span>Identidade visual conforme Manual de Marca · Jan/2026</span>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.5 7.3L3 21l2.3-5.4A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8.5 9.5c0 4 2.5 6 5.5 6.2"/></svg>
+</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>
